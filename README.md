@@ -1,4 +1,4 @@
-# **NarrateAStory.com | Museum Technology | Digital Heritage | Eye-tracking for Audience Engagement Analytics**
+# **NarrateAStory.com | Museum Technology | Eye-tracking and Behavioural Analytics**
 
 A collaborative research platform exploring digital technologies for heritage documentation through ontologies and audience engagement analysis using eye-tracking.
 
