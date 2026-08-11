@@ -1,6 +1,6 @@
-# **NarrateAStory.com | Museum Technology | Heritage Ontology | User Engagement Analysis**
+# **NarrateAStory.com | Cultural Analysis | Heritage Ontology | User Engagement Analysis**
 
-A museum technology platform that enables rare heritage documentation using ontologies and user engagement analysis using eye tracking.
+A cultural analysis platform that enables rare heritage documentation using ontologies and user engagement analysis using eye tracking.
 
 ## **Focus Areas**
 
@@ -9,7 +9,7 @@ A museum technology platform that enables rare heritage documentation using onto
 - Developing ontology mapping techniques and immersive storytelling experiences for rare heritage
 - Developing low-cost eye-tracking systems for audience engagement analysis in heritage exhibitions
 
-While developed for digital heritage research, these low-cost eye-tracking methodologies are designed to be extensible and adaptable to other behavioural analysis domains, such as social attention research in ADHD.
+While developed for cultural analysis research, these low-cost eye-tracking methodologies are designed to be extensible and adaptable to other behavioural analysis domains, such as social attention research in ADHD.
 
 ## **Reference**
 Deb, B. (2024). *Collaborative Heritage Mapping through Publicly Sourced Triplets.* Primitive Tider, 26, 95–103. https://doi.org/10.5617/pt.12093
